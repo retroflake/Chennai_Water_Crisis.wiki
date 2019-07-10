@@ -1,0 +1,2 @@
+Welcome to the Chennai_Water_Crisis wiki!
+Link to the blog for the same: [Medium Blog](https://medium.com/@harjotspahwa/interactive-data-visualization-of-chennai-water-crisis-using-plotly-15e5000ad7df)
